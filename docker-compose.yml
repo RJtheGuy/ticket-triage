@@ -1,0 +1,42 @@
+# docker compose up --build            -> http://localhost:8080
+# docker compose --profile ollama up   -> also runs Ollama in a container
+name: ticket-triage
+
+services:
+  backend:
+    build: ./backend
+    environment:
+      # Ollama on this computer (Docker Desktop) or another machine; with the
+      # "ollama" profile set OLLAMA_HOST=http://ollama:11434 in .env
+      OLLAMA_HOST: ${OLLAMA_HOST:-http://host.docker.internal:11434}
+      ENCODER: ${ENCODER:-}            # e.g. tfidf_char to skip the embedding download
+      LLM_ENABLED: ${LLM_ENABLED:-}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    volumes:
+      - model-cache:/cache                      # downloaded embedding models
+      - ./backend/models.yaml:/app/models.yaml:ro   # edit, then: docker compose restart backend
+      - ./backend/domain:/app/domain:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"     # reach Ollama on the host (needed on Linux)
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "${PORT:-8080}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+  ollama:
+    image: ollama/ollama
+    profiles: ["ollama"]
+    volumes:
+      - ollama-models:/root/.ollama
+    restart: unless-stopped
+
+volumes:
+  model-cache:
+  ollama-models:

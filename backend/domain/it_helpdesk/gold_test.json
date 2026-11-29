@@ -1,0 +1,242 @@
+[
+ {
+  "text": "Buongiorno, da stamattina nessuno in amministrazione riesce a entrare nel gestionale, siamo fermi",
+  "category": "Software e applicazioni",
+  "urgency": "Alta",
+  "duplicate_of": null
+ },
+ {
+  "text": "Ciao, quando potete mi installate Visio? Nessuna fretta",
+  "category": "Software e applicazioni",
+  "urgency": "Bassa",
+  "duplicate_of": null
+ },
+ {
+  "text": "La fine del mese è un disastro: l'ERP va in timeout con errore 504 su ogni schermata",
+  "category": "Software e applicazioni",
+  "urgency": "Media",
+  "duplicate_of": "K3"
+ },
+ {
+  "text": "Il browser dice che il sito dei clienti non è sicuro, sembra il certificato",
+  "category": "Software e applicazioni",
+  "urgency": "Media",
+  "duplicate_of": "K8"
+ },
+ {
+  "text": "Il CRM non salva più le note delle chiamate, errore 500",
+  "category": "Software e applicazioni",
+  "urgency": "Media",
+  "duplicate_of": null
+ },
+ {
+  "text": "Outlook mi chiede la password in continuazione da quando l'ho cambiata ieri",
+  "category": "Accesso e account",
+  "urgency": "Media",
+  "duplicate_of": "K2"
+ },
+ {
+  "text": "Ho sbagliato la password troppe volte e ora l'utente è bloccato",
+  "category": "Accesso e account",
+  "urgency": "Media",
+  "duplicate_of": "K5"
+ },
+ {
+  "text": "Vorrei sapere come attivare l'autenticazione a due fattori sul nuovo telefono",
+  "category": "Accesso e account",
+  "urgency": "Bassa",
+  "duplicate_of": null
+ },
+ {
+  "text": "Il nuovo stagista inizia domani e non ha ancora le credenziali",
+  "category": "Accesso e account",
+  "urgency": "Media",
+  "duplicate_of": null
+ },
+ {
+  "text": "Non ho accesso alla cartella condivisa del progetto Alfa",
+  "category": "Accesso e account",
+  "urgency": "Bassa",
+  "duplicate_of": null
+ },
+ {
+  "text": "Da casa la VPN cade ogni cinque minuti dopo l'update di Windows di martedì",
+  "category": "Rete e connettività",
+  "urgency": "Media",
+  "duplicate_of": "K1"
+ },
+ {
+  "text": "URGENTE: internet è down in tutta la sede, i clienti non riescono a contattarci",
+  "category": "Rete e connettività",
+  "urgency": "Alta",
+  "duplicate_of": null
+ },
+ {
+  "text": "In sala riunioni il Wi-Fi è troppo lento per le videochiamate",
+  "category": "Rete e connettività",
+  "urgency": "Media",
+  "duplicate_of": "K7"
+ },
+ {
+  "text": "Le unità di rete non si vedono più dal mio portatile",
+  "category": "Rete e connettività",
+  "urgency": "Media",
+  "duplicate_of": null
+ },
+ {
+  "text": "La sede di Treviso non raggiunge il server, connessione assente",
+  "category": "Rete e connettività",
+  "urgency": "Alta",
+  "duplicate_of": null
+ },
+ {
+  "text": "La multifunzione al secondo piano ha tutti i documenti bloccati in coda",
+  "category": "Hardware e dispositivi",
+  "urgency": "Media",
+  "duplicate_of": "K4"
+ },
+ {
+  "text": "Mi è caduto il portatile e lo schermo è rotto",
+  "category": "Hardware e dispositivi",
+  "urgency": "Media",
+  "duplicate_of": null
+ },
+ {
+  "text": "Servirebbe un mouse nuovo, quello attuale fa doppio clic",
+  "category": "Hardware e dispositivi",
+  "urgency": "Bassa",
+  "duplicate_of": null
+ },
+ {
+  "text": "Il monitor rimane nero anche se il PC è acceso",
+  "category": "Hardware e dispositivi",
+  "urgency": "Media",
+  "duplicate_of": null
+ },
+ {
+  "text": "Il proiettore non funziona e tra un'ora abbiamo la presentazione al cliente",
+  "category": "Hardware e dispositivi",
+  "urgency": "Alta",
+  "duplicate_of": null
+ },
+ {
+  "text": "Nel portale la fattura di novembre compare due volte, dobbiamo pagarla due volte?",
+  "category": "Fatturazione e contratti",
+  "urgency": "Media",
+  "duplicate_of": "K6"
+ },
+ {
+  "text": "Ci mandate il preventivo per altre cinque licenze?",
+  "category": "Fatturazione e contratti",
+  "urgency": "Bassa",
+  "duplicate_of": null
+ },
+ {
+  "text": "In fattura c'è un servizio che non abbiamo mai attivato",
+  "category": "Fatturazione e contratti",
+  "urgency": "Media",
+  "duplicate_of": null
+ },
+ {
+  "text": "Vorrei sapere la data di scadenza del contratto di manutenzione",
+  "category": "Fatturazione e contratti",
+  "urgency": "Bassa",
+  "duplicate_of": null
+ },
+ {
+  "text": "Il bonifico è partito la settimana scorsa ma ci arriva il sollecito di pagamento",
+  "category": "Fatturazione e contratti",
+  "urgency": "Media",
+  "duplicate_of": null
+ },
+ {
+  "text": "buongiorno nn riesco a stampare niente dalla stampante del 2 piano, si blocca tutto in coda",
+  "category": "Hardware e dispositivi",
+  "urgency": "Media",
+  "duplicate_of": "K4"
+ },
+ {
+  "text": "2026-11-30 07:58:02 ERROR vpn-gw-01 tunnel IPsec down per 14 utenti remoti dopo patch Windows KB5049",
+  "category": "Rete e connettività",
+  "urgency": "Alta",
+  "duplicate_of": "K1"
+ },
+ {
+  "text": "FATAL db-erp-01 tablespace pieno, il gestionale non registra più ordini",
+  "category": "Software e applicazioni",
+  "urgency": "Alta",
+  "duplicate_of": null
+ },
+ {
+  "text": "ciao, la tastiera del portatile ha due tasti che non vanno, quando potete",
+  "category": "Hardware e dispositivi",
+  "urgency": "Bassa",
+  "duplicate_of": null
+ },
+ {
+  "text": "Il cliente Rossi ci segnala che sul portale vede due volte la stessa fattura di ottobre",
+  "category": "Fatturazione e contratti",
+  "urgency": "Media",
+  "duplicate_of": "K6"
+ },
+ {
+  "text": "Salve, il collega non riesce più a loggarsi: account bloccato dopo troppi tentativi",
+  "category": "Accesso e account",
+  "urgency": "Media",
+  "duplicate_of": "K5"
+ },
+ {
+  "text": "Vorremmo disdire il servizio di backup dal 1 gennaio, come dobbiamo procedere?",
+  "category": "Fatturazione e contratti",
+  "urgency": "Bassa",
+  "duplicate_of": null
+ },
+ {
+  "text": "Teams non parte più dopo l'aggiornamento, resta sulla schermata bianca",
+  "category": "Software e applicazioni",
+  "urgency": "Media",
+  "duplicate_of": null
+ },
+ {
+  "text": "Il telefono fisso della reception non ha linea da stamattina",
+  "category": "Rete e connettività",
+  "urgency": "Media",
+  "duplicate_of": null
+ },
+ {
+  "text": "Dopo il reset della password Outlook non scarica più le email e chiede sempre le credenziali",
+  "category": "Accesso e account",
+  "urgency": "Media",
+  "duplicate_of": "K2"
+ },
+ {
+  "text": "Sospetta email di phishing ricevuta da tutto l'ufficio commerciale, alcuni hanno cliccato il link",
+  "category": "Accesso e account",
+  "urgency": "Alta",
+  "duplicate_of": null
+ },
+ {
+  "text": "Il monitor esterno non viene rilevato dalla docking station",
+  "category": "Hardware e dispositivi",
+  "urgency": "Media",
+  "duplicate_of": null
+ },
+ {
+  "text": "Abbiamo bisogno della copia conforme del contratto firmato a marzo",
+  "category": "Fatturazione e contratti",
+  "urgency": "Bassa",
+  "duplicate_of": null
+ },
+ {
+  "text": "In sala grande il wifi non regge, la call con il cliente continua a bloccarsi",
+  "category": "Rete e connettività",
+  "urgency": "Media",
+  "duplicate_of": "K7"
+ },
+ {
+  "text": "Chrome dice che il certificato del portale clienti non è valido",
+  "category": "Software e applicazioni",
+  "urgency": "Media",
+  "duplicate_of": "K8"
+ }
+]

@@ -1,0 +1,6 @@
+-r requirements.txt
+pytest
+httpx               # FastAPI's test client
+matplotlib          # benchmark chart and notebook
+pandas              # notebook
+jupyter

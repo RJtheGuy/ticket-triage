@@ -1,0 +1,42 @@
+[
+  {
+    "id": "S1",
+    "source": "email",
+    "text": "Buongiorno,\nda dopo l'aggiornamento di Windows di ieri la VPN si scollega ogni 5 minuti e da casa non riesco ad aprire le cartelle di rete. Ho già riavviato due volte.\nGrazie,\nGiulia Bianchi – Ufficio Acquisti"
+  },
+  {
+    "id": "S2",
+    "source": "log",
+    "text": "2026-11-27 08:42:17 CRITICAL srv-erp-01 gateway timeout HTTP 504 on /ordini/salva (12 occorrenze in 5 minuti) - utenti amministrazione bloccati"
+  },
+  {
+    "id": "S3",
+    "source": "email",
+    "text": "URGENTE: da stamattina tutto l'ufficio di Treviso non ha internet e i clienti non riescono a contattarci. Il router è acceso ma nessuna postazione naviga. Marco Ferrari"
+  },
+  {
+    "id": "S4",
+    "source": "portale",
+    "text": "Ciao, quando avete tempo mi installereste Visio sul portatile? Nessuna fretta, mi serve per la prossima settimana."
+  },
+  {
+    "id": "S5",
+    "source": "email",
+    "text": "Gentili, nel portale clienti la fattura n. 2026/1184 compare due volte con lo stesso importo. Dobbiamo pagarla due volte? Cordiali saluti, Studio Rossi Srl"
+  },
+  {
+    "id": "S6",
+    "source": "telefono",
+    "text": "La stampante del secondo piano ha tutti i documenti fermi in coda, segna errore. Ticket precedente INC-20931."
+  },
+  {
+    "id": "S7",
+    "source": "email",
+    "text": "Ho cambiato la password ieri e adesso Outlook mi chiede le credenziali in continuazione, le email nuove non arrivano più. Indirizzo luca.verdi@azienda.it, PC 10.0.4.27."
+  },
+  {
+    "id": "S8",
+    "source": "log",
+    "text": "WARN backup-nas-02 job notturno 'contabilita' fallito: errore E-1042 spazio insufficiente sul volume di destinazione"
+  }
+]

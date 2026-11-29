@@ -1,0 +1,56 @@
+# Which model each task uses. Change one line and restart: no code changes.
+# `python -m eval.benchmark` compares the candidates below on your data.
+
+encoder: minilm              # text representation, one of `encoders` below
+fallback_encoder: tfidf_char # used automatically if `encoder` can't be loaded
+classifier: logreg           # logreg | linear_svc | knn | centroid
+review_below: 0.45           # category confidence below this -> "da verificare"
+
+duplicates:
+  method: hybrid             # cosine | bm25 | hybrid
+  semantic_weight: 0.7       # hybrid = weight * cosine + (1 - weight) * BM25
+  signal_bonus:              # added when ticket and issue share an extracted value
+    codici_errore: 0.20
+    sistemi: 0.10
+  threshold: auto            # auto = calibrated on labelled duplicates in labels.json,
+                             # or a number (e.g. 0.6) to fix it by hand
+  calibration_beta: 2        # F-beta used to calibrate: 2 = recall counts twice as much,
+                             # because a missed duplicate costs more than a flag a human dismisses
+
+llm:                         # only used to draft the reply
+  enabled: true
+  model: mistral             # any model pulled in Ollama
+  temperature: 0.3
+
+encoders:
+  tfidf_word:
+    type: tfidf
+    analyzer: word
+    ngram_range: [1, 2]
+  tfidf_char:
+    type: tfidf
+    analyzer: char_wb        # character n-grams: robust to Italian endings and typos
+    ngram_range: [3, 5]
+  minilm:
+    type: sentence-transformers
+    name: paraphrase-multilingual-MiniLM-L12-v2   # 384 dims, ~470 MB, fast on CPU
+  e5_small:
+    type: sentence-transformers
+    name: intfloat/multilingual-e5-small          # e5 models expect this prefix
+    prefix: "query: "
+  e5_base:
+    type: sentence-transformers
+    name: intfloat/multilingual-e5-base
+    prefix: "query: "
+    heavy: true                                   # only benchmarked with --heavy
+  bge_m3:
+    type: sentence-transformers
+    name: BAAI/bge-m3                             # strongest here, ~2.3 GB, slower
+    heavy: true
+
+benchmark:
+  encoders: [tfidf_word, tfidf_char, minilm, e5_small, e5_base, bge_m3]
+  classifiers: [logreg, linear_svc, knn, centroid]
+  duplicate_methods: [cosine, bm25, hybrid]
+  folds: 5
+

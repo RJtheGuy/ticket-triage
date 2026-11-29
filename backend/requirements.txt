@@ -1,0 +1,13 @@
+# Runtime
+agno>=3.2
+ollama
+openai              # imported by Agno's Ollama model class; no OpenAI key is needed
+fastapi
+uvicorn[standard]
+python-multipart    # file uploads for /api/ingest
+python-dotenv
+pyyaml
+numpy
+scikit-learn
+sentence-transformers
+spacy>=3.7

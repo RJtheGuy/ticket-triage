@@ -1,0 +1,66 @@
+[
+  {
+    "id": "K1",
+    "title": "VPN si disconnette dopo l'aggiornamento di Windows",
+    "description": "Dopo l'ultimo aggiornamento di Windows la VPN aziendale si disconnette ogni pochi minuti e non si riesce a raggiungere le cartelle di rete da casa.",
+    "category": "Rete e connettività",
+    "status": "In lavorazione",
+    "workaround": "Disinstallare e reinstallare il client VPN dal portale software; la patch definitiva è prevista entro venerdì."
+  },
+  {
+    "id": "K2",
+    "title": "Outlook non sincronizza dopo il cambio password",
+    "description": "Dopo il cambio della password di dominio Outlook continua a chiedere le credenziali e le nuove email non arrivano.",
+    "category": "Accesso e account",
+    "status": "Risolto con procedura",
+    "workaround": "Chiudere Outlook, rimuovere le credenziali salvate in Gestione credenziali di Windows e riaprire Outlook inserendo la nuova password."
+  },
+  {
+    "id": "K3",
+    "title": "Gestionale lento con errore 504 a fine mese",
+    "description": "Il gestionale ERP è molto lento durante la chiusura di fine mese e alcune schermate vanno in timeout con errore 504.",
+    "category": "Software e applicazioni",
+    "status": "In lavorazione",
+    "workaround": "Lanciare le estrazioni pesanti dopo le 18:00; stiamo aumentando le risorse del server srv-erp-01."
+  },
+  {
+    "id": "K4",
+    "title": "Stampante del secondo piano con coda bloccata",
+    "description": "La stampante multifunzione del secondo piano non stampa: i documenti restano in coda e risultano in errore.",
+    "category": "Hardware e dispositivi",
+    "status": "Risolto con procedura",
+    "workaround": "Spegnere la stampante per 30 secondi e svuotare la coda di stampa dal PC; se il problema resta, aprire un ticket con il numero di serie."
+  },
+  {
+    "id": "K5",
+    "title": "Account bloccato dopo tentativi di accesso errati",
+    "description": "L'utente non riesce più ad accedere perché l'account è stato bloccato dopo cinque tentativi con password sbagliata.",
+    "category": "Accesso e account",
+    "status": "Risolto con procedura",
+    "workaround": "Lo sblocco avviene automaticamente dopo 30 minuti, oppure l'help desk può sbloccarlo subito dopo verifica dell'identità."
+  },
+  {
+    "id": "K6",
+    "title": "Fattura duplicata nel portale clienti",
+    "description": "Alcuni clienti vedono due volte la stessa fattura nel portale clienti con lo stesso numero e lo stesso importo.",
+    "category": "Fatturazione e contratti",
+    "status": "In lavorazione",
+    "workaround": "La fattura è stata emessa una sola volta: il duplicato è solo un problema di visualizzazione e non va pagato due volte."
+  },
+  {
+    "id": "K7",
+    "title": "Wi-Fi lento nella sala riunioni",
+    "description": "La connessione Wi-Fi nella sala riunioni grande è molto lenta e le videochiamate si bloccano quando ci sono molte persone.",
+    "category": "Rete e connettività",
+    "status": "In lavorazione",
+    "workaround": "Usare il cavo di rete disponibile sul tavolo; è previsto un nuovo access point la prossima settimana."
+  },
+  {
+    "id": "K8",
+    "title": "Certificato scaduto sul portale clienti",
+    "description": "Aprendo il portale clienti il browser mostra l'avviso di connessione non sicura perché il certificato SSL è scaduto.",
+    "category": "Software e applicazioni",
+    "status": "In lavorazione",
+    "workaround": "Il nuovo certificato è in installazione; nel frattempo il portale resta raggiungibile dal link interno."
+  }
+]

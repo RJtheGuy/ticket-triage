@@ -1,0 +1,100 @@
+# Domain pack: everything specific to one ticket office lives in this folder.
+# To adapt the app to another help desk (HR, facilities, customer service...),
+# copy the folder, edit this file and the JSON data, and set DOMAIN_DIR.
+#
+#   domain.yaml        rules: urgency, extraction, reply wording   (this file)
+#   labels.json        labelled examples the category model learns from
+#   gold_test.json     hand-checked test set: NEVER used for training
+#   known_issues.json  starting list of known issues
+#   samples.json       example tickets shown in the UI
+
+name: Help desk IT (esempio)
+language: it
+spacy_model: it_core_news_md   # null = regex only
+
+urgency:
+  base: 1                     # every message starts here ("Media" by default)
+  levels:                     # minimum score for each level, highest first
+    Alta: 4
+    Media: 1
+  fallback_level: Bassa       # below the lowest minimum
+  rules:                      # regex (case-insensitive), points, reason shown to the operator
+    - pattern: '\burgente\b|\bcritic[oa]\b|\bcritical\b|\bfatal\b'
+      points: 3
+      reason: segnalato come urgente o critico
+    - pattern: '\bdown\b|siamo (fermi|bloccati)|non possiamo (lavorare|operare)|impossibile lavorare|tutto fermo|utenti [\w ]*bloccati|non registra'
+      points: 3
+      reason: lavoro bloccato
+    - pattern: '\btutt[oaie]\b.*\b(ufficio|sede|utenti|reparto|amministrazione)\b|\bnessuno\b|\b(la|intera) sede\b|\b\d{2,} utenti\b'
+      points: 2
+      reason: riguarda più persone o un'intera sede
+    - pattern: '\bclienti\b.*\bnon\b|\bal cliente\b|\bproduzione\b|perdita di dati|sicurezza|phishing|violazione'
+      points: 2
+      reason: impatto su clienti, dati o sicurezza
+    - pattern: "\\btra un'ora\\b|\\bentro (oggi|un'ora|stasera)\\b|\\bsubito\\b"
+      points: 2
+      reason: scadenza imminente
+    - pattern: '\bnon funziona\b|\bnon riesc[oe]\b|\bnon arriva(no)?\b|\bnon si (apre|accende|collega)\b|\bnon raggiunge\b|\bassente\b|\bbloccat[oaie]\b|\blent[oa]\b|\bcade\b|\bin errore\b'
+      points: 1
+      reason: funzione non disponibile o rallentata
+    - pattern: '\berror[e]?\b|\btimeout\b|\bfallit[oa]\b|\bcrash\b|\bwarn\b'
+      points: 1
+      reason: errore tecnico
+    - pattern: 'quando (potete|avete tempo)|nessuna fretta|non urgente|vorrei sapere|\bpreventivo\b|\bservirebbe\b'
+      points: -2
+      reason: nessuna urgenza indicata
+    - pattern: 'ho cliccato|link sospetto|ho inserito la password'
+      points: 3
+      reason: possibile compromissione dell'account
+
+extraction:
+  patterns:                   # field name -> regex; the field name is shown in the UI
+    codici_errore: '\b(?:HTTP\s*[45]\d{2}|errore\s+[45]\d{2}|(?!(?:INC|TCK|REQ)-)[A-Z]{1,4}-\d{3,5}|0x[0-9A-Fa-f]{8}|KB\d{6,7})\b'
+    ticket_collegati: '\b(?:INC|TCK|REQ)-?\d{3,8}\b|#\d{3,8}\b'
+    indirizzi_ip: '\b(?:\d{1,3}\.){3}\d{1,3}\b'
+    email: '\b[\w.+-]+@[\w-]+\.[\w.]+\b'
+    server: '\b[a-z]{2,}-[a-z]{2,}-\d{1,3}\b'
+    numeri_fattura: '\b\d{4}/\d{2,6}\b'
+  code_prefixes_to_strip: '^(?:http|errore)\s*'   # "errore 504" and "HTTP 504" -> "504"
+  systems:                    # word in the text -> system label
+    vpn: VPN
+    outlook: Outlook
+    teams: Teams
+    erp: Gestionale ERP
+    gestionale: Gestionale ERP
+    crm: CRM
+    stampante: Stampante
+    multifunzione: Stampante
+    wi-fi: Wi-Fi
+    wifi: Wi-Fi
+    windows: Windows
+    portale: Portale clienti
+    backup: Backup
+    router: Rete
+    excel: Excel
+    visio: Visio
+    chrome: Browser
+  spacy_labels:               # spaCy entity label -> field name
+    PER: persone
+    ORG: organizzazioni
+    LOC: luoghi
+
+reply:
+  instructions:
+    - Sei un operatore dell'help desk IT di un'azienda italiana.
+    - "Scrivi una bozza di risposta breve al cliente: massimo 5 frasi, in italiano, tono cortese e concreto."
+    - "Usa solo le informazioni del ticket e dell'analisi: non inventare tempi, nomi o soluzioni."
+    - Se c'è un problema noto collegato, spiega che è già noto e riporta la soluzione temporanea.
+    - Se l'urgenza è Alta, conferma che il ticket è stato preso in carico con priorità.
+    - "Chiudi con 'Cordiali saluti, Help Desk'. Non aggiungere oggetto né note per l'operatore."
+    - "Usa sempre il Lei e inizia con 'Buongiorno'."
+    - "Non dire che il problema è già noto se l'analisi non indica un problema noto collegato."
+    - "Non inserire link, segnaposto tra parentesi quadre o la priorità interna."
+  template:                   # used when the LLM is off or unreachable
+    greeting: Buongiorno,
+    received: "grazie per la segnalazione: l'abbiamo registrata nell'area {category}."
+    known_issue: "Si tratta di un problema già noto ({title}), stato: {status}."
+    workaround: "Nel frattempo può procedere così: {workaround}"
+    urgent: Il ticket è stato preso in carico con priorità alta e la ricontatteremo a breve.
+    normal: Un tecnico la ricontatterà appena possibile con i prossimi passi.
+    closing: Cordiali saluti, Help Desk

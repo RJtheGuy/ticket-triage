@@ -1,0 +1,310 @@
+[
+ {
+  "text": "Non riesco ad accedere al mio account, dice password errata anche se è giusta",
+  "category": "Accesso e account"
+ },
+ {
+  "text": "Mi serve il reset della password del dominio, l'ho dimenticata",
+  "category": "Accesso e account"
+ },
+ {
+  "text": "Il mio utente risulta bloccato e non posso entrare nel PC",
+  "category": "Accesso e account",
+  "duplicate_of": "K5"
+ },
+ {
+  "text": "Outlook continua a chiedermi la password dopo che l'ho cambiata",
+  "category": "Accesso e account",
+  "duplicate_of": "K2"
+ },
+ {
+  "text": "Non arriva il codice per l'autenticazione a due fattori sul telefono",
+  "category": "Accesso e account"
+ },
+ {
+  "text": "Nuovo collega in arrivo lunedì, servono utente e casella email",
+  "category": "Accesso e account"
+ },
+ {
+  "text": "Non ho i permessi per aprire la cartella condivisa dell'amministrazione",
+  "category": "Accesso e account"
+ },
+ {
+  "text": "Il login al portale fornitori dà credenziali non valide",
+  "category": "Accesso e account"
+ },
+ {
+  "text": "Ho cambiato telefono e non riesco più a usare l'app di autenticazione",
+  "category": "Accesso e account"
+ },
+ {
+  "text": "Richiesta disattivazione account di un dipendente che ha lasciato l'azienda",
+  "category": "Accesso e account"
+ },
+ {
+  "text": "Teams mi disconnette e chiede di rifare l'accesso ogni ora",
+  "category": "Accesso e account"
+ },
+ {
+  "text": "La password è scaduta e il sistema non mi fa impostarne una nuova",
+  "category": "Accesso e account"
+ },
+ {
+  "text": "Internet non funziona in tutto l'ufficio del primo piano",
+  "category": "Rete e connettività"
+ },
+ {
+  "text": "La VPN da casa non si collega, resta in attesa e poi va in errore",
+  "category": "Rete e connettività"
+ },
+ {
+  "text": "Il Wi-Fi in sala riunioni è lentissimo e le chiamate si bloccano",
+  "category": "Rete e connettività",
+  "duplicate_of": "K7"
+ },
+ {
+  "text": "Non vedo più le unità di rete mappate, la cartella condivisa non si apre",
+  "category": "Rete e connettività"
+ },
+ {
+  "text": "Il cavo di rete della mia postazione non dà segnale",
+  "category": "Rete e connettività"
+ },
+ {
+  "text": "Dalla sede di Treviso non raggiungiamo il server di Vicenza",
+  "category": "Rete e connettività"
+ },
+ {
+  "text": "La connessione cade ogni dieci minuti da stamattina",
+  "category": "Rete e connettività"
+ },
+ {
+  "text": "Il sito web aziendale non si raggiunge dall'esterno, timeout",
+  "category": "Rete e connettività"
+ },
+ {
+  "text": "Il telefono VoIP non prende la linea, nessun segnale di rete",
+  "category": "Rete e connettività"
+ },
+ {
+  "text": "Velocità di download molto bassa sulla rete ospiti",
+  "category": "Rete e connettività"
+ },
+ {
+  "text": "Dopo l'aggiornamento la VPN si scollega continuamente",
+  "category": "Rete e connettività",
+  "duplicate_of": "K1"
+ },
+ {
+  "text": "Il firewall blocca l'accesso al portale del cliente",
+  "category": "Rete e connettività"
+ },
+ {
+  "text": "La stampante del secondo piano non stampa, documenti fermi in coda",
+  "category": "Hardware e dispositivi",
+  "duplicate_of": "K4"
+ },
+ {
+  "text": "Il portatile non si accende più, nemmeno con il caricatore",
+  "category": "Hardware e dispositivi"
+ },
+ {
+  "text": "Lo schermo del monitor sfarfalla e a volte diventa nero",
+  "category": "Hardware e dispositivi"
+ },
+ {
+  "text": "La tastiera wireless non risponde anche con batterie nuove",
+  "category": "Hardware e dispositivi"
+ },
+ {
+  "text": "Mi serve un secondo monitor per la postazione",
+  "category": "Hardware e dispositivi"
+ },
+ {
+  "text": "Il PC fa un rumore forte e si spegne da solo quando si scalda",
+  "category": "Hardware e dispositivi"
+ },
+ {
+  "text": "Lo scanner non invia più le scansioni via email",
+  "category": "Hardware e dispositivi"
+ },
+ {
+  "text": "La batteria del portatile dura meno di un'ora",
+  "category": "Hardware e dispositivi"
+ },
+ {
+  "text": "Il proiettore della sala riunioni non rileva il segnale HDMI",
+  "category": "Hardware e dispositivi"
+ },
+ {
+  "text": "Il telefono aziendale ha lo schermo rotto",
+  "category": "Hardware e dispositivi"
+ },
+ {
+  "text": "La docking station non carica il portatile e non vede i monitor",
+  "category": "Hardware e dispositivi"
+ },
+ {
+  "text": "Toner finito sulla multifunzione dell'amministrazione",
+  "category": "Hardware e dispositivi"
+ },
+ {
+  "text": "Il gestionale si blocca quando salvo un ordine",
+  "category": "Software e applicazioni"
+ },
+ {
+  "text": "Excel si chiude da solo quando apro il file del budget",
+  "category": "Software e applicazioni"
+ },
+ {
+  "text": "Il gestionale ERP è lentissimo e dà errore 504",
+  "category": "Software e applicazioni",
+  "duplicate_of": "K3"
+ },
+ {
+  "text": "Mi serve l'installazione di AutoCAD sulla mia postazione",
+  "category": "Software e applicazioni"
+ },
+ {
+  "text": "Dopo l'aggiornamento il programma di contabilità non si apre",
+  "category": "Software e applicazioni"
+ },
+ {
+  "text": "Il portale clienti mostra connessione non sicura e certificato scaduto",
+  "category": "Software e applicazioni",
+  "duplicate_of": "K8"
+ },
+ {
+  "text": "Teams non condivide lo schermo durante le riunioni",
+  "category": "Software e applicazioni"
+ },
+ {
+  "text": "Il report delle vendite esce vuoto da ieri",
+  "category": "Software e applicazioni"
+ },
+ {
+  "text": "L'app mobile del magazzino va in crash alla scansione del codice a barre",
+  "category": "Software e applicazioni"
+ },
+ {
+  "text": "Errore 500 quando provo a esportare in PDF dal CRM",
+  "category": "Software e applicazioni"
+ },
+ {
+  "text": "Windows chiede di riavviare per aggiornamenti ogni giorno",
+  "category": "Software e applicazioni"
+ },
+ {
+  "text": "Il backup notturno del database è fallito con errore",
+  "category": "Software e applicazioni"
+ },
+ {
+  "text": "Nel portale vedo la stessa fattura due volte",
+  "category": "Fatturazione e contratti",
+  "duplicate_of": "K6"
+ },
+ {
+  "text": "L'importo della fattura di ottobre non corrisponde al contratto",
+  "category": "Fatturazione e contratti"
+ },
+ {
+  "text": "Vorrei sapere quando scade il nostro contratto di assistenza",
+  "category": "Fatturazione e contratti"
+ },
+ {
+  "text": "Ci è stato addebitato un servizio che non abbiamo mai richiesto",
+  "category": "Fatturazione e contratti"
+ },
+ {
+  "text": "Richiesta di una copia della fattura numero 2026/1184",
+  "category": "Fatturazione e contratti"
+ },
+ {
+  "text": "Vorremmo aggiungere dieci licenze al contratto attuale",
+  "category": "Fatturazione e contratti"
+ },
+ {
+  "text": "Il pagamento con bonifico risulta non ricevuto ma l'abbiamo fatto",
+  "category": "Fatturazione e contratti"
+ },
+ {
+  "text": "Dobbiamo cambiare l'indirizzo di fatturazione e la PEC",
+  "category": "Fatturazione e contratti"
+ },
+ {
+  "text": "Disdetta del servizio di backup dal prossimo anno",
+  "category": "Fatturazione e contratti"
+ },
+ {
+  "text": "La nota di credito promessa non è ancora arrivata",
+  "category": "Fatturazione e contratti"
+ },
+ {
+  "text": "Preventivo per il rinnovo delle licenze antivirus",
+  "category": "Fatturazione e contratti"
+ },
+ {
+  "text": "Errore nella partita IVA riportata in fattura",
+  "category": "Fatturazione e contratti"
+ },
+ {
+  "text": "ERROR srv-app-02 timeout HTTP 504 sul modulo ordini, utenti non riescono a salvare",
+  "category": "Software e applicazioni"
+ },
+ {
+  "text": "CRITICAL servizio fatturazione elettronica arrestato: eccezione non gestita nel job notturno",
+  "category": "Software e applicazioni"
+ },
+ {
+  "text": "WARN fw-core-01 link down sulla porta 24, perdita di pacchetti verso la sede",
+  "category": "Rete e connettività"
+ },
+ {
+  "text": "ERROR nas-01 disco 3 guasto, array RAID degradato",
+  "category": "Hardware e dispositivi"
+ },
+ {
+  "text": "WARN dc-01 troppi tentativi di accesso falliti per l'utente mrossi, account bloccato",
+  "category": "Accesso e account"
+ },
+ {
+  "text": "nn riesco a lavorare da casa, la vpn si stacca di continuo da quando ho fatto gli aggiornamenti",
+  "category": "Rete e connettività",
+  "duplicate_of": "K1"
+ },
+ {
+  "text": "WARN vpn-gw-02 sessioni utenti remoti chiuse ogni 3 minuti dopo patch Windows",
+  "category": "Rete e connettività",
+  "duplicate_of": "K1"
+ },
+ {
+  "text": "ERROR srv-erp-01 504 Gateway Timeout su /report/mensile durante la chiusura",
+  "category": "Software e applicazioni",
+  "duplicate_of": "K3"
+ },
+ {
+  "text": "la stampante al secondo piano segna errore e la coda non si svuota",
+  "category": "Hardware e dispositivi",
+  "duplicate_of": "K4"
+ },
+ {
+  "text": "Dopo aver aggiornato la password Outlook non si sincronizza più",
+  "category": "Accesso e account",
+  "duplicate_of": "K2"
+ },
+ {
+  "text": "il cliente ci scrive che sul portale ha la stessa fattura duplicata",
+  "category": "Fatturazione e contratti",
+  "duplicate_of": "K6"
+ },
+ {
+  "text": "al browser compare l'avviso certificato scaduto sul portale",
+  "category": "Software e applicazioni",
+  "duplicate_of": "K8"
+ },
+ {
+  "text": "utente bloccato, ha sbagliato la password 5 volte di fila",
+  "category": "Accesso e account",
+  "duplicate_of": "K5"
+ }
+]

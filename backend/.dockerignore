@@ -1,0 +1,9 @@
+.venv/
+.env
+data/
+results/
+notebooks/
+tests/
+scripts/
+**/__pycache__/
+.pytest_cache/
